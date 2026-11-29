@@ -30,11 +30,23 @@ jobs:
 
       - name: Fetch stats, repos and feed
         env:
-          # Optional: a read-only token (repo + read:user) stored as STATS_TOKEN
-          # gives private-inclusive commit counts. Falls back to GITHUB_TOKEN.
           STATS_TOKEN: ${{ secrets.STATS_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 scripts/fetch_profile_data.py
+        run: |
+          max_retries=3
+          for attempt in $(seq 1 $max_retries); do
+            echo "Attempt $attempt/$max_retries"
+            if python3 scripts/fetch_profile_data.py; then
+              exit 0
+            fi
+            if [ "$attempt" -lt "$max_retries" ]; then
+              wait=$((2 ** attempt))
+              echo "Failed — retrying in ${wait}s..."
+              sleep $wait
+            fi
+          done
+          echo "::error::fetch_profile_data.py failed after $max_retries attempts"
+          exit 1
 
       - name: Generate SVGs and README
         run: python3 scripts/gen_profile.py
