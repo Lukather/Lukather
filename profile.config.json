@@ -7,7 +7,7 @@
     "STRAMBI"
   ],
   "handle": "lukather",
-  "role": "AI APPLIED @ EPAM",
+  "role": "APPLIED AI @ EPAM",
   "stack": [
     "LLM ENGINEERING",
     "PYTHON",
@@ -16,7 +16,7 @@
     "SELF-HOSTING"
   ],
   "location": "MILAN · IT",
-  "about": "I work on Applied AI at EPAM. I build AI systems that survive contact with real users, and I care about the boring parts: clear documentation, visible behaviour, nothing surprising in production. Away from work I run a homelab, write about games in my newsletter Il giocatore, and ship small tools nobody asked for.",
+  "about": "I work on Applied AI at EPAM. I build AI systems that survive contact with real users, and I care about the boring parts: clear documentation, visible behaviour, nothing surprising in production.",
   "targets": [
     {
       "repo": "obsidian-reminder-telegram",
