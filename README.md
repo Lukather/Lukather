@@ -5,7 +5,7 @@
   The "Refresh profile" GitHub Action does this daily with fresh stats.
 -->
 
-<p align="center"><img src="assets/stage/hero.svg" width="100%" alt="Lorenzo Strambi, Applied Ai @ Epam. 461 commits, 5 stars, 9 public repos." /></p>
+<p align="center"><img src="assets/stage/hero.svg" width="100%" alt="Lorenzo Strambi, Applied Ai @ Epam. 462 commits, 5 stars, 9 public repos." /></p>
 
 <p align="center"><img src="assets/stage/about.svg" width="100%" alt="I work on Applied AI at EPAM. I build AI systems that survive contact with real users, and I care about the boring parts: clear documentation, visible behaviour, nothing surprising in production." /></p>
 
